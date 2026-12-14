@@ -1,0 +1,43 @@
+# macOS / editor files
+.DS_Store
+.AppleDouble
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local datasets (do not commit source data)
+train.csv
+test.csv
+*.parquet
+*.feather
+
+# Model binaries and generated pipeline artifacts
+pipeline_artifacts/
+*.joblib
+*.pkl
+*.pickle
+
+# Customer-level outputs / potentially sensitive prediction exports
+outputs/32_risk_scoring_validation.csv
+outputs/34_submission.csv
+outputs/35_test_risk_scores.csv
+outputs/*customer*level*.csv
+
+# Runtime and temporary files
+catboost_info/
+*.log
+temp/
+tmp/
